@@ -9,3 +9,4 @@
 **Outros**
 
 [Criando e configurando uma VLAN](https://www.youtube.com/watch?v=KF-9SEidcJ4) <br>
+[LabCisco: Configuração de Switches e VLANs](https://www.youtube.com/watch?v=Bs3Hx1z0qrA) <br>
