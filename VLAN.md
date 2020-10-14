@@ -4,3 +4,8 @@
 1 - [CCNA - Aula 05 - VLAN - Teoria](https://www.youtube.com/watch?v=J8YEWGi6gLQ) <br>
 2 - [Curso CCNA - Aula 05 - VLAN - Laboratorio](https://www.youtube.com/watch?v=4SCGlufcgJo) <br>
 3 - [Curso CCNA – Prática de VLAN, Trunk 802.1Q e roteamento entre VLANs](http://www.dltec.com.br/blog/cisco/pratica-de-vlan-trunk-802-1q-e-roteamento-entre-vlans-curso-cisco-ccna/) <br>
+
+
+**Outros**
+
+[Criando e configurando uma VLAN](https://www.youtube.com/watch?v=KF-9SEidcJ4) <br>
