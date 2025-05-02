@@ -6,6 +6,7 @@
 3 - [Curso CCNA – Prática de VLAN, Trunk 802.1Q e roteamento entre VLANs](http://www.dltec.com.br/blog/cisco/pratica-de-vlan-trunk-802-1q-e-roteamento-entre-vlans-curso-cisco-ccna/) <br>
 4 - [VLANs Simples](https://www.youtube.com/watch?v=zTLyVXkHqy4) <br>
 5 - [VLANs com Trunk](https://www.youtube.com/watch?v=01Q_nonAg_Y) <br>
+6 - [SEPARANDO REDE POR VLANS PACKET TRACER](https://www.youtube.com/watch?v=aZ5x6gqAkog) <br>
 
 
 **Outros**
