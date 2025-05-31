@@ -11,5 +11,6 @@
 
 **Outros**
 
+[Tipos de VLns](https://membros.domine.cloud/en/club/guilhermeteles/products/3302027/content/3ea5amgweg?source=CLASS_MODULES_LIST) <br>
 [Criando e configurando uma VLAN](https://www.youtube.com/watch?v=KF-9SEidcJ4) <br>
 [LabCisco: Configuração de Switches e VLANs](https://www.youtube.com/watch?v=Bs3Hx1z0qrA) <br>
