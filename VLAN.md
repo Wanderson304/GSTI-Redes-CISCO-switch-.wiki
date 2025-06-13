@@ -7,7 +7,7 @@
 4 - [VLANs Simples](https://www.youtube.com/watch?v=zTLyVXkHqy4) <br>
 5 - [VLANs com Trunk](https://www.youtube.com/watch?v=01Q_nonAg_Y) <br>
 6 - [SEPARANDO REDE POR VLANS PACKET TRACER](https://www.youtube.com/watch?v=aZ5x6gqAkog) <br>
-
+7 - [O que é e Como Configurar VLAN](https://www.youtube.com/watch?v=uH2T9SxtOl4) <br>
 
 **Outros**
 
