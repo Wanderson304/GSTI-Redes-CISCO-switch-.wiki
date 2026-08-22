@@ -2,6 +2,7 @@
 
 Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VLAN) <br>
 
+0 - [O que é e Como Configurar VLAN? Aprenda a Base de Redes!](https://www.youtube.com/watch?v=uH2T9SxtOl4&t=53s) - [[BASE]] <br>
 0 - [O que é VLAN? (portas Trunk e Access, modo TAG e UNTAG)](https://www.youtube.com/watch?v=6FsEkAckVu0) - [[BASE]] <br>
 1 - [CCNA - Aula 05 - VLAN - Teoria](https://www.youtube.com/watch?v=J8YEWGi6gLQ) <br>
 2 - [Curso CCNA - Aula 05 - VLAN - Laboratorio](https://www.youtube.com/watch?v=4SCGlufcgJo) <br>
