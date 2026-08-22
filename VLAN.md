@@ -1,5 +1,6 @@
-
 **VLAN**
+
+Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VLAN) <br>
 
 0 - [O que é VLAN? (portas Trunk e Access, modo TAG e UNTAG)](https://www.youtube.com/watch?v=6FsEkAckVu0) - [[BASE]] <br>
 1 - [CCNA - Aula 05 - VLAN - Teoria](https://www.youtube.com/watch?v=J8YEWGi6gLQ) <br>
