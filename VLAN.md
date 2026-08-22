@@ -12,10 +12,8 @@ Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VL
 1 - [CCNA - Aula 05 - VLAN - Teoria](https://www.youtube.com/watch?v=J8YEWGi6gLQ) <br>
 2 - [Curso CCNA - Aula 05 - VLAN - Laboratorio](https://www.youtube.com/watch?v=4SCGlufcgJo) <br>
 3 - [Curso CCNA – Prática de VLAN, Trunk 802.1Q e roteamento entre VLANs](http://www.dltec.com.br/blog/cisco/pratica-de-vlan-trunk-802-1q-e-roteamento-entre-vlans-curso-cisco-ccna/) <br>
-4 - [VLANs Simples](https://www.youtube.com/watch?v=zTLyVXkHqy4) <br>
-5 - [VLANs com Trunk](https://www.youtube.com/watch?v=01Q_nonAg_Y) <br>
-6 - [SEPARANDO REDE POR VLANS PACKET TRACER](https://www.youtube.com/watch?v=aZ5x6gqAkog) <br>
-7 - [O que é e Como Configurar VLAN](https://www.youtube.com/watch?v=uH2T9SxtOl4) <br>
+4 - [SEPARANDO REDE POR VLANS PACKET TRACER](https://www.youtube.com/watch?v=aZ5x6gqAkog) <br>
+5 - [O que é e Como Configurar VLAN](https://www.youtube.com/watch?v=uH2T9SxtOl4) <br>
 
 **Outros**
 
