@@ -18,6 +18,7 @@ Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VL
 
 **Comunicação entre Vlans**
 
+[Aula Prática sobre Tipos de VLANs, Trunking e Roteamento Entre VLANs](https://www.youtube.com/watch?v=yMEGBA6C19U) <br>
 [Implementação e Roteamento entre Vlans](https://www.youtube.com/watch?v=ID8IJzBm--w) <br>
 [Como interligar VLANS - Aula 30](https://www.youtube.com/watch?v=l0cXZtBJxHQ) <br>
 [Configurando VLANs com Trunk - Aula 31](https://www.youtube.com/watch?v=Nnhm-NNUmuY) <br>
