@@ -8,12 +8,20 @@ Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VL
 
 1 - [Cisco Packet Tracer - VLANs Simples](https://www.youtube.com/watch?v=zTLyVXkHqy4) <br>
 1 - [Cisco Packet Tracer - VLANs com Trunk](https://www.youtube.com/watch?v=01Q_nonAg_Y&t=22s) <br>
+1 - [Como Configurar VLAN num Switch](https://www.youtube.com/watch?v=0NklYpjJHXE) <br>
 
 1 - [CCNA - Aula 05 - VLAN - Teoria](https://www.youtube.com/watch?v=J8YEWGi6gLQ) <br>
 2 - [Curso CCNA - Aula 05 - VLAN - Laboratorio](https://www.youtube.com/watch?v=4SCGlufcgJo) <br>
 3 - [Curso CCNA – Prática de VLAN, Trunk 802.1Q e roteamento entre VLANs](http://www.dltec.com.br/blog/cisco/pratica-de-vlan-trunk-802-1q-e-roteamento-entre-vlans-curso-cisco-ccna/) <br>
 4 - [SEPARANDO REDE POR VLANS PACKET TRACER](https://www.youtube.com/watch?v=aZ5x6gqAkog) <br>
 5 - [O que é e Como Configurar VLAN](https://www.youtube.com/watch?v=uH2T9SxtOl4) <br>
+
+**Comunicação entre Vlans**
+
+[Implementação e Roteamento entre Vlans](https://www.youtube.com/watch?v=ID8IJzBm--w) <br>
+[Como interligar VLANS - Aula 30](https://www.youtube.com/watch?v=l0cXZtBJxHQ) <br>
+[Configurando VLANs com Trunk - Aula 31](https://www.youtube.com/watch?v=Nnhm-NNUmuY) <br>
+[CCNA - Como configurar roteamento entre VLANs em redes cisco ? [PASSO A PASSO]](https://www.youtube.com/watch?v=SPUMzhH4qSA&t=40s) - [[BASE]] <br>
 
 **Outros**
 
