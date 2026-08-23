@@ -1,10 +1,21 @@
 **VLAN**
 
 Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VLAN) <br>
+[Doc Configuring VLANs](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html) <br>
 
 0 - [O que é e Como Configurar VLAN? Aprenda a Base de Redes!](https://www.youtube.com/watch?v=uH2T9SxtOl4&t=53s) - [[BASE]] <br>
 0 - [O que é VLAN? (portas Trunk e Access, modo TAG e UNTAG)](https://www.youtube.com/watch?v=6FsEkAckVu0) - [[BASE]] <br>
 0 - [COMO CONFIGURAR VLAN SWITCH CISCO 100% PRATICO](https://www.youtube.com/watch?v=YL2Gt4HwW4M) - [[BASE]] <br>
+
+0 - [APRENDA VLAN (E COMECE A DOMINAR REDES)](https://www.youtube.com/watch?v=nDErdGmrRGo) <br>
+0 - [Como configurar VLans em dispositivos Cisco](https://www.alura.com.br/artigos/como-configurar-vlans-em-dispositivos-cisco) <br>
+1 - [Criando e configurando uma VLAN](https://www.youtube.com/watch?v=KF-9SEidcJ4) <br>
+2 - [Roteamento entre VLAN em Dispositivos Cisco](http://www.dltec.com.br/blog/cisco/roteamento-entre-vlan-em-dispositivos-cisco/) <br>
+3.1 - [Saiba VLAN e aprenda na prática!](https://www.youtube.com/watch?v=QRUj53XI9IQ) <br>
+3.2 - [Você sabe o que é Roteamento Inter-VLAN?](https://www.youtube.com/watch?v=qX87iOOOG7Y&t=319s) <br>
+4 - [Roteamento Inter Vlan com EVE-NG](https://www.youtube.com/watch?v=FcbeaWB_DnE) <br>
+5 - [Configuração de VLAN via CLI em switches gerenciados 300/500 Series](https://www.cisco.com/c/pt_br/support/docs/smb/switches/cisco-small-business-300-series-managed-switches/smb4986-vlan-configuration-via-cli-on-300-500-series-managed-switche.html) <br>
+6 - [Configurar o roteamento entre VLANs usando um roteador externo](https://www.cisco.com/c/pt_br/support/docs/lan-switching/inter-vlan-routing/14976-50.html) <br>
 
 1 - [Criando duas VLANs com nosso switch - Prof. Bruno Clemente](https://www.youtube.com/watch?v=7iOq5RBg9n4&list=PLBD6aEb9KlCV7TLzmgMoyZn9RUj68qjRI&index=8) - [[BASE]] <br>
 1 - [Configurando porta Trunk para VLANs entre 2 Switches - Prof. Bruno Clemente](https://www.youtube.com/watch?v=ISQwXiyCEE0&list=PLBD6aEb9KlCV7TLzmgMoyZn9RUj68qjRI&index=9) - [[BASE]] <br>
