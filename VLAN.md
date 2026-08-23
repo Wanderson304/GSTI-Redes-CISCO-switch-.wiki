@@ -1,6 +1,8 @@
 **VLAN**
 
 Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VLAN) <br>
+Associado a [https://github.com/Wanderson304/GSTI-Redes-CISCO/wiki/VLAN](https://github.com/Wanderson304/GSTI-Redes-CISCO/wiki/VLAN) <br>
+
 [Doc Configuring VLANs](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/5_x/nx-os/layer2/configuration/guide/Cisco_Nexus_7000_Series_NX-OS_Layer_2_Switching_Configuration_Guide_Release_5-x_chapter4.html) <br>
 
 0 - [O que é e Como Configurar VLAN? Aprenda a Base de Redes!](https://www.youtube.com/watch?v=uH2T9SxtOl4&t=53s) - [[BASE]] <br>
