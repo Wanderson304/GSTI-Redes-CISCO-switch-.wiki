@@ -6,6 +6,7 @@ Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VL
 0 - [O que é VLAN? (portas Trunk e Access, modo TAG e UNTAG)](https://www.youtube.com/watch?v=6FsEkAckVu0) - [[BASE]] <br>
 0 - [COMO CONFIGURAR VLAN SWITCH CISCO 100% PRATICO](https://www.youtube.com/watch?v=YL2Gt4HwW4M) - [[BASE]] <br>
 
+1 - [Criando duas VLANs com nosso switch - Prof. Bruno Clemente](https://www.youtube.com/watch?v=7iOq5RBg9n4&list=PLBD6aEb9KlCV7TLzmgMoyZn9RUj68qjRI&index=8) <br>
 1 - [Cisco Packet Tracer - VLANs Simples](https://www.youtube.com/watch?v=zTLyVXkHqy4) <br>
 1 - [Cisco Packet Tracer - VLANs com Trunk](https://www.youtube.com/watch?v=01Q_nonAg_Y&t=22s) <br>
 1 - [Como Configurar VLAN num Switch](https://www.youtube.com/watch?v=0NklYpjJHXE) <br>
