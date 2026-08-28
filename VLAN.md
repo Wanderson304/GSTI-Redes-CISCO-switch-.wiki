@@ -44,3 +44,7 @@ Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VL
 [Tipos de VLns](https://membros.domine.cloud/en/club/guilhermeteles/products/3302027/content/3ea5amgweg?source=CLASS_MODULES_LIST) <br>
 [Criando e configurando uma VLAN](https://www.youtube.com/watch?v=KF-9SEidcJ4) <br>
 [LabCisco: Configuração de Switches e VLANs](https://www.youtube.com/watch?v=Bs3Hx1z0qrA) <br>
+
+**Anotações**
+
+<img width="725" height="912" alt="image" src="https://github.com/user-attachments/assets/9438db84-4abc-4eb5-9a48-3a5fb6f50457" />
