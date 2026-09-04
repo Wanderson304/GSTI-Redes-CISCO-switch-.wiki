@@ -47,9 +47,9 @@ Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VL
 
 **Anotações**
 
-<img width="725" height="912" alt="image" src="https://github.com/user-attachments/assets/9438db84-4abc-4eb5-9a48-3a5fb6f50457" />
+<img width="725" height="912" alt="image" src="https://github.com/user-attachments/assets/9438db84-4abc-4eb5-9a48-3a5fb6f50457" /> <br>
 
 **Exemplo de configuração de VLAN + Trunk**
 
-<img width="916" height="912" alt="image" src="https://github.com/user-attachments/assets/f567f9fc-5763-4cb4-b9c7-fc562624820e" />
+<img width="916" height="912" alt="image" src="https://github.com/user-attachments/assets/f567f9fc-5763-4cb4-b9c7-fc562624820e" /> <br>
 
