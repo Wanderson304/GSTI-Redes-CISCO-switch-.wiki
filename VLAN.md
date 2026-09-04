@@ -31,6 +31,13 @@ Associado a [GSTI-Redes/VLAN](https://github.com/Wanderson304/GSTI-Redes/wiki/VL
 4 - [SEPARANDO REDE POR VLANS PACKET TRACER](https://www.youtube.com/watch?v=aZ5x6gqAkog) <br>
 5 - [O que é e Como Configurar VLAN](https://www.youtube.com/watch?v=uH2T9SxtOl4) <br>
 
+**VLAN + Firewall(Fortigate)
+
+[Como Configurar VLANs no EVE-NG: Switch Cisco e Fortigate do Zero - parte 1](https://www.youtube.com/watch?v=TT8PSmouE2Y) <br>
+[Como Configurar VLANs no EVE-NG: Switch Cisco e Fortigate do Zero - parte 2](https://www.youtube.com/watch?v=aV8oOh3E2F8) <br>
+[Demonstrando VLANs e Regras de Firewall no FortiGate e Switch Cisco](https://www.youtube.com/watch?v=hCu66bAiiJM) <br>
+
+
 **Comunicação entre Vlans**
 
 [Aula Prática sobre Tipos de VLANs, Trunking e Roteamento Entre VLANs](https://www.youtube.com/watch?v=yMEGBA6C19U) <br>
